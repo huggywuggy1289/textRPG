@@ -1,0 +1,212 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="0716-1.cpp" />
+    <ClCompile Include="0716-0.cpp" />
+    <ClCompile Include="0720-0.cpp" />
+    <ClCompile Include="1.cpp" />
+    <ClCompile Include="array.cpp" />
+    <ClCompile Include="mini.cpp" />
+    <ClCompile Include="baseball.cpp" />
+    <ClCompile Include="bosslaid.cpp" />
+    <ClCompile Include="c.cpp" />
+    <ClCompile Include="callBytest.cpp" />
+    <ClCompile Include="HandleDungeon.cpp" />
+    <ClCompile Include="HandleShop.cpp" />
+    <ClCompile Include="HandleStatAlloc.cpp" />
+    <ClCompile Include="HandleTown.cpp" />
+    <ClCompile Include="stlTest.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Monster.cpp" />
+    <ClCompile Include="greedy.cpp" />
+    <ClCompile Include="condition.cpp" />
+    <ClCompile Include="function_return_and_cout.cpp" />
+    <ClCompile Include="callBy.cpp" />
+    <ClCompile Include="makebaseball.cpp" />
+    <ClCompile Include="Player.cpp" />
+    <ClCompile Include="pointer.cpp" />
+    <ClCompile Include="pointer2.cpp" />
+    <ClCompile Include="recursion.cpp" />
+    <ClCompile Include="rixrpg.cpp" />
+    <ClCompile Include="rpg.cpp" />
+    <ClCompile Include="pyramidStar.cpp" />
+    <ClCompile Include="reversepyramidStar.cpp" />
+    <ClCompile Include="stl.cpp" />
+    <ClCompile Include="string.cpp" />
+    <ClCompile Include="testarray.cpp" />
+    <ClCompile Include="testString.cpp" />
+    <ClCompile Include="utils.cpp" />
+    <ClCompile Include="vector.cpp" />
+    <ClCompile Include="hashtable.cpp" />
+    <ClCompile Include="increase.cpp" />
+    <ClCompile Include="mergesort.cpp" />
+    <ClCompile Include="operator.cpp" />
+    <ClCompile Include="problem1.cpp" />
+    <ClCompile Include="recycle.cpp" />
+    <ClCompile Include="RSP.cpp" />
+    <ClCompile Include="money.cpp" />
+    <ClCompile Include="typeChange.cpp" />
+    <ClCompile Include="week3_class2.cpp" />
+    <ClCompile Include="realTest.cpp" />
+    <ClCompile Include="test.cpp" />
+    <ClCompile Include="test1.cpp" />
+    <ClCompile Include="week1_work0.cpp" />
+    <ClCompile Include="week1_work1.cpp" />
+    <ClCompile Include="week1_work2.cpp" />
+    <ClCompile Include="week1_work3.cpp" />
+    <ClCompile Include="week1_work4.cpp" />
+    <ClCompile Include="week2_work0.cpp" />
+    <ClCompile Include="week2_work1.cpp" />
+    <ClCompile Include="week2_work10.cpp" />
+    <ClCompile Include="week2_work2.cpp" />
+    <ClCompile Include="week2_work3.cpp" />
+    <ClCompile Include="week2_work4.cpp" />
+    <ClCompile Include="week2_work5.cpp" />
+    <ClCompile Include="week2_work6-1.cpp" />
+    <ClCompile Include="week2_work6.cpp" />
+    <ClCompile Include="week3_class0.cpp" />
+    <ClCompile Include="week3_class1.cpp" />
+    <ClCompile Include="rand.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="mini.h" />
+    <ClInclude Include="Dragon.h" />
+    <ClInclude Include="Dungeon.h" />
+    <ClInclude Include="GameState.h" />
+    <ClInclude Include="HandleDungeon.h" />
+    <ClInclude Include="HandleShop.h" />
+    <ClInclude Include="HandleStatAlloc.h" />
+    <ClInclude Include="HandleTown.h" />
+    <ClInclude Include="Item.h" />
+    <ClInclude Include="stlTest.h" />
+    <ClInclude Include="Monster.h" />
+    <ClInclude Include="Player.h" />
+    <ClInclude Include="stl.h" />
+    <ClInclude Include="Utils.h" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{d568beb5-99ca-4e78-9ce1-4287f7f28a45}</ProjectGuid>
+    <RootNamespace>unreal11</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
